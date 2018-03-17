@@ -20,8 +20,8 @@ object:{
 	object + stuff
 	stuff
 object = stuff
-	object = object + stuff
-	object = stuff + stuff
+object = object + stuff
+object = stuff + stuff
 ```
 A and B are isolated functions that can be input verbatim into the grapher   
 such as `z` `log(z)` `(z + z^2 - atan(z))` `im(z) - re(z)`
