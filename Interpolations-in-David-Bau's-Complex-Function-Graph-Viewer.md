@@ -1,0 +1,78 @@
+The syntax I will use here is that for 
+object:{
+	stuff
+	more stuff
+}
+
+object can be equal to anything inside the bracer
+Eg:
+object = stuff
+object = more stuff
+And this can be applied recursively such as
+object:{
+	object + stuff
+	stuff
+object = stuff
+	object = object + stuff
+	object = stuff + stuff
+
+To obtain interpolations between A and B:
+
+A and B are isolated functions that can be input verbatim into the grapher
+such as "z" "log(z)" "(z + z^2 - atan(z))" "im(z) - re(z)"
+
+q and R start at 0 and end at 1
+K starts at 1 and ends at 0
+
+q:{
+	t
+	r
+	(s/2+1/2)
+	(u/2+1/2)
+	(n/59-1/59)
+}
+t linearly moves from 0 to 1, 
+r moves by sine from 0 to 1 to 0,
+s moves by sine from 0 to 1 to 0 to -1 to 0,
+u moves from 1 to i to -1 to -i to 1 around the unit circle
+n moves from 1 to 60 in integer steps
+
+
+R and K can be applied recursively, let R = q for initial calculation
+R:{
+	R
+	(1-K)
+	sin(Rpi/2)
+	cos(Kpi/2)
+}
+
+K:{
+	K
+	(1-R)
+	sin(Kpi/2)
+	cos(Rpi/2)
+
+T:{
+	A*K+B*R
+	A^K*B^R
+	e^(log(A)log(B)/log(T))
+}
+
+An example of a transformation being constructed:
+
+e^(log(A)log(B)/log(T))
+T = A^K*B^R
+e^(log(A)log(B)/log(A^K*B^R))
+K = (1-R)
+e^(log(A)log(B)/log(A^(1-R)*B^R))
+R = sin(Rpi/2)
+e^(log(A)log(B)/log(A^(1-sin(Rpi/2))*B^sin(Rpi/2)))
+R = q
+e^(log(A)log(B)/log(A^(1-sin(qpi/2))*B^sin(qpi/2)))
+q = (u/2+1/2)
+e^(log(A)log(B)/log(A^(1-sin((u/2+1/2)pi/2))*B^sin((u/2+1/2)pi/2)))
+A = z, B = sqrt(z)
+e^(log(z)log(sqrt(z))/log(z^(1-sin((u/2+1/2)pi/2))*(sqrt(z))^sin((u/2+1/2)pi/2)))
+
+Copy the line above and it will be a valid input into the grapher
+ 
