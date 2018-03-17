@@ -24,8 +24,9 @@ To obtain interpolations between A and B:
 A and B are isolated functions that can be input verbatim into the grapher
 such as "z" "log(z)" "(z + z^2 - atan(z))" "im(z) - re(z)"
 
-q and R start at 0 and end at 1
-K starts at 1 and ends at 0
+q moves such that it begins at 0 and passes through 1 at an easily identifiable point.
+R starts at 0 for p = 0 and ends at 1 for p = 1
+K starts at 1 for p = 0 and ends at 0 for p = 1
 
 q:{
 	t
