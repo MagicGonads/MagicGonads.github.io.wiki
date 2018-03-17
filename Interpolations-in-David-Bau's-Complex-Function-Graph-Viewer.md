@@ -74,6 +74,9 @@ e^(log(A)log(B)/log(A^(1-sin(qpi/2))*B^sin(qpi/2)))
 q = (u/2+1/2)
 e^(log(A)log(B)/log(A^(1-sin((u/2+1/2)pi/2))*B^sin((u/2+1/2)pi/2)))
 A = z, B = sqrt(z)
-e^(log(z)log(sqrt(z))/log(z^(1-sin((u/2+1/2)pi/2))*(sqrt(z))^sin((u/2+1/2)pi/2)))
+e^(log(z)log(sqrt(z))/log(z^(1-sin((u/2+1/2)pi/2))*(sqrt(z))^sin((u/2+1/2)pi/2)))````
 
-Copy the line above and it will be a valid input into the grapher````
+Copy the line above and it will be a valid input into the grapher
+
+That will result in 
+http://davidbau.com/conformal/#e%5E(log(z)log(sqrt(z))%2Flog(z%5E(1-sin((u%2F2%2B1%2F2)pi%2F2))*(sqrt(z))%5Esin((u%2F2%2B1%2F2)pi%2F2)))
