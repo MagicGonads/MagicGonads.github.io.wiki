@@ -33,7 +33,8 @@ let A = z and B = F(z) where F(z) is the inverse function of f(z)
    
 To obtain interpolations between A and B:   
 
-q moves such that it begins at 0 and passes through 1 at an easily identifiable point.  
+q moves such that it begins at 0 and passes through 1 at an easily identifiable point.   
+(such as 0.25, 0.5, 0.75, or 1 on the slider)
 ```
 q:{
 	t
