@@ -25,9 +25,6 @@ A and B are isolated functions that can be input verbatim into the grapher
 such as "z" "log(z)" "(z + z^2 - atan(z))" "im(z) - re(z)"
 
 q moves such that it begins at 0 and passes through 1 at an easily identifiable point.
-R starts at 0 for p = 0 and ends at 1 for p = 1
-K starts at 1 for p = 0 and ends at 0 for p = 1
-
 q:{
 	t
 	r
@@ -41,7 +38,8 @@ s moves by sine from 0 to 1 to 0 to -1 to 0,
 u moves from 1 to i to -1 to -i to 1 around the unit circle
 n moves from 1 to 60 in integer steps
 
-
+R=0 for p=0 and R=1 for q=1
+K=1 for p=0 and K=0 for q=1
 R and K can be applied recursively, let R = q for initial calculation
 R:{
 	R
@@ -56,7 +54,7 @@ K:{
 	sin(Kpi/2)
 	cos(Rpi/2)
 
-T is an operation such that T=A for p=0, and T=B for p=1
+T is an operation such that T=A for q=0, and T=B for q=1
 T:{
 	A*K+B*R
 	A^K*B^R
