@@ -78,7 +78,7 @@ T:{
 	e^(log(A)log(B)/log(T))
 }
 ```
-An example of a transformation being constructed:  
+An example of an interpolation being constructed:  
 ```
 T = e^(log(A)log(B)/log(T))
 e^(log(A)log(B)/log(T))
