@@ -71,36 +71,36 @@ K:{
 	cos(Rpi/2)
 }
 ```
-T is an operation such that T=A for q=0, and T=B for q=1  
+T(A,B) is an operation such that T=A for q=0, and T=B for q=1  
 T can be applied recursively,   
 let T be some T that does not already include T for initial calculation   
 ```
 T:{
 	A*K+B*R
 	A^K*B^R
-	e^(log(A)log(B)/log(T))
+	e^(log(A)log(B)/log(T(B,A))
 }
 ```
 An example of an interpolation being constructed:  
 ```
-T = e^(log(A)log(B)/log(T))
-e^(log(A)log(B)/log(T))
-T = A^K*B^R
-e^(log(A)log(B)/log(A^K*B^R))
+T = e^(log(A)log(B)/log(T(B,A)))
+e^(log(A)log(B)/log(T(B,A)))
+T(B,A) = B^K*A^R
+e^(log(A)log(B)/log(B^K*A^R))
 K = (1-R)
-e^(log(A)log(B)/log(A^(1-R)*B^R))
+e^(log(A)log(B)/log(B^(1-R)*A^R))
 R = sin(Rpi/2)
-e^(log(A)log(B)/log(A^(1-sin(Rpi/2))*B^sin(Rpi/2)))
+e^(log(A)log(B)/log(B^(1-sin(Rpi/2))*A^sin(Rpi/2)))
 R = q
-e^(log(A)log(B)/log(A^(1-sin(qpi/2))*B^sin(qpi/2)))
-q = (u/2+1/2)
-e^(log(A)log(B)/log(A^(1-sin((u/2+1/2)pi/2))*B^sin((u/2+1/2)pi/2)))
+e^(log(A)log(B)/log(B^(1-sin(qpi/2))*A^sin(qpi/2)))
+q = (1/2-u/2)
+e^(log(A)log(B)/log(B^(1-sin((1/2-u/2)pi/2))*A^sin((1/2-u/2)pi/2)))
 A = z, B = sqrt(z)
-e^(log(z)log(sqrt(z))/log(z^(1-sin((u/2+1/2)pi/2))*(sqrt(z))^sin((u/2+1/2)pi/2)))    
+e^(log(z)log(sqrt(z))/log(sqrt(z)^(1-sin((1/2-u/2)pi/2))*z^sin((1/2-u/2)pi/2)))    
 ```
 Copy the line above and it will be a valid input into the grapher
 
 That will result in 
-http://davidbau.com/conformal/#e%5E(log(z)log(sqrt(z))%2Flog(z%5E(1-sin((u%2F2%2B1%2F2)pi%2F2))*(sqrt(z))%5Esin((u%2F2%2B1%2F2)pi%2F2)))
+http://davidbau.com/conformal/#e%5E(log(z)log(sqrt(z))%2Flog(sqrt(z)%5E(1-sin((1%2F2-u%2F2)pi%2F2))*z%5Esin((1%2F2-u%2F2)pi%2F2)))&a=repeat
 
-This interpolation rests on z more than it does sqrt(z) because of the R expression I chose.
+This interpolation rests on sqrt(z) more than it does z because of the R expression I chose.
