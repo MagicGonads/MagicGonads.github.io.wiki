@@ -56,6 +56,7 @@ K:{
 	sin(Kpi/2)
 	cos(Rpi/2)
 
+T is an operation such that T=A for p=0, and T=B for p=1
 T:{
 	A*K+B*R
 	A^K*B^R
