@@ -19,10 +19,15 @@ object = stuff
 	object = object + stuff
 	object = stuff + stuff
 
-To obtain interpolations between A and B:
-
 A and B are isolated functions that can be input verbatim into the grapher
 such as "z" "log(z)" "(z + z^2 - atan(z))" "im(z) - re(z)"
+
+To graph a transformation of the output plane between z and f(z):
+let A = z and B = f(z)
+To graph a transformation of the input plane between z and f(z):
+let A = z and B = F(z) where F(z) is the inverse function of f(z)
+
+To obtain interpolations between A and B:
 
 q moves such that it begins at 0 and passes through 1 at an easily identifiable point.
 q:{
