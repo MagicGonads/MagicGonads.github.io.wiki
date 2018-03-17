@@ -70,6 +70,7 @@ T:{
 
 An example of a transformation being constructed:
 
+T = e^(log(A)log(B)/log(T))
 e^(log(A)log(B)/log(T))
 T = A^K*B^R
 e^(log(A)log(B)/log(A^K*B^R))
