@@ -44,6 +44,7 @@ q:{
 	(n/59-1/59)
 }
 ```
+p can be any combination of t,r,s,u,n
 t linearly moves from 0 to 1,   
 r moves by sine from 0 to 1 to 0,  
 s moves by sine from 0 to 1 to 0 to -1 to 0,   
