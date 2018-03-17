@@ -89,3 +89,5 @@ Copy the line above and it will be a valid input into the grapher
 
 That will result in 
 http://davidbau.com/conformal/#e%5E(log(z)log(sqrt(z))%2Flog(z%5E(1-sin((u%2F2%2B1%2F2)pi%2F2))*(sqrt(z))%5Esin((u%2F2%2B1%2F2)pi%2F2)))
+
+This interpolation rests on z more than it does sqrt(z) because of the R expression I chose.
