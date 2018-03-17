@@ -55,6 +55,7 @@ K:{
 	cos(Rpi/2)
 
 T is an operation such that T=A for q=0, and T=B for q=1
+T can be applied recursively, let T be some T that does not already include T for initial calculation
 T:{
 	A*K+B*R
 	A^K*B^R
