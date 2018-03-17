@@ -51,7 +51,7 @@ s moves by sine from 0 to 1 to 0 to -1 to 0,
 u moves from 1 to i to -1 to -i to 1 around the unit circle   
 n moves from 1 to 60 in integer steps   
 
-R and K can be any functions such that
+R and K can be any functions such that   
 R=0 for p=0 and R=1 for q=1   
 K=1 for p=0 and K=0 for q=1   
 R and K can be applied recursively, let R = q for initial calculation   
