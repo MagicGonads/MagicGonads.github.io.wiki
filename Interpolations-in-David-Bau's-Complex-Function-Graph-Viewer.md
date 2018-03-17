@@ -68,6 +68,7 @@ K:{
 	(1-R)
 	sin(Kpi/2)
 	cos(Rpi/2)
+}
 ```
 T is an operation such that T=A for q=0, and T=B for q=1  
 T can be applied recursively,   
