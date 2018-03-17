@@ -39,9 +39,9 @@ q moves such that it begins at 0 and passes through 1 at an easily identifiable 
 q:{
 	t
 	r
-	(s/2+1/2)
-	(u/2+1/2)
+	(1/2-u/2)
 	(n/59-1/59)
+	(s^2)
 }
 ```
 p can be any combination of t,r,s,u,n   
