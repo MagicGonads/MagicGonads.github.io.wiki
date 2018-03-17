@@ -8,13 +8,13 @@ object:{
 }
 ```
    
-object can be equal to anything inside the bracer
+object can be equal to anything inside the bracer   
 Eg:
 ```
 object = stuff
 object = more stuff
 ```
-And this can be applied recursively such as
+This can be applied recursively such as
 ```
 object:{
 	object + stuff
