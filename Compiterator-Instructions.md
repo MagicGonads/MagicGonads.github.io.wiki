@@ -7,8 +7,8 @@
 * `left arrow`: Previous layer {EDIT}    
 * `E`: Cycle iteration mode and mouse input {RENDER}    
 * `B`: Cycle colour mode {RENDER}   
-* `N`: Toggle node reselection {RENDER}    
-* `M`: Toggle layer reselection {RENDER}    
+* `N`: Cycle node exclusion {RENDER}    
+* `M`: Cycle layer exclusion {RENDER}    
 * `<`: Decrease colour cycle depth {RENDER}    
 * `>`: Increase colour cycle depth {RENDER}    
 * `enter`: Save Image {RENDER}    
