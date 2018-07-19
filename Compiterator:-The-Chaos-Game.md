@@ -1,4 +1,6 @@
-## [Compiterator](https://magicgonads.github.io/compiterator/index.html)
+#### [Compiterator](https://magicgonads.github.io/compiterator/index.html)
+
+## Controls
 
 * `space`: Toggle RENDER/EDIT modes   
 * `L alt` **HOLD** + LMB: Add node {EDIT}    
@@ -15,3 +17,10 @@
 * `<`: Decrease colour cycle depth {RENDER}    
 * `>`: Increase colour cycle depth {RENDER}    
 * `enter`: Save Image {RENDER}    
+
+## Instructions
+
+## Background Information
+
+## Examples
+
