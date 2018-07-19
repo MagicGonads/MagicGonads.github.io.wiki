@@ -39,7 +39,7 @@ The mouse behaves differently in each algorithm:
 * In the second mode, clicking will set the complex parameter for the linear interpolation algorithm, drag the mouse around slowly to see accumulative effects.
 * In the third mode, clicking will set the complex parameter for the constant distance algorithm, drag the mouse around slowly to see accumulative effects.      
                            
-Pressing n and m cycle the exclusion algorithm for the nodes and layers, this does not clear the screen. Both default to 0.   
+Pressing N and M cycle the exclusion algorithm for the nodes and layers, this does not clear the screen. Both default to 0.   
 At the value of 1, no longer can the previously chosen item be chosen again.    
 Beyond 1 it excludes the "nth" next item from being chosen.
 
