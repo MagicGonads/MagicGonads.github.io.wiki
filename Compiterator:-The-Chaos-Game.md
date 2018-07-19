@@ -37,13 +37,25 @@ The mouse behaves differently in each algorithm:
 * In the second mode, clicking will set the complex parameter for the linear interpolation algorithm, drag the mouse around slowly to see accumulative effects.
 * In the third mode, clicking will set the complex parameter for the constant distance algorithm, drag the mouse around slowly to see accumulative effects.      
                            
+Pressing n and m cycle the exclusion algorithm for the nodes and layers, this does not clear the screen. Both default to 0.   
+At the value of 1, no longer can the previously chosen item be chosen again.    
+Beyond 1 it excludes the "nth" next item from being chosen.
+
 You can cycle through different modes of the colours shown by pressing B. This will clear the screen.   
 The depth to which the colour algorithm refers to can be increased or decreased by using `>` and `<`.    
 This will increase the time it takes the render to fill but it can allow for a clearer exploration of the self-similarities and symmetries in the fractal structures produced.
 
 ## Background Information
-
+The chaos game involves choosing points in a probabilistic algorithm and iterating the movement by some other algorithm to the chosen point of a tracked point.   
+This often produces mathematical attractors, shapes which are approached regardless of the starting value of the iteration given enough iterations.   
+This program completes 500 iterations a frame.   
    At 50% probability each iteration there is a chance that a new layer is chosen at random, this could include the layer previously selected.
    Each iteration in the chosen layer a single node is chosen at random, it also can include the node that was previously selected.  
+What layers and nodes can be selected in relevance to the previously selected layers and nodes can be changed.   
+There are three algorithms for the iteration:
+1. The iterated point moves to the midpoint of itself and the chosen node.
+1. The iterated point moves on a linear interpolation to the chosen node with a complex parameter.
+1. The iterated point moves by a rotation of a constant complex vector towards the chosen node.
+
 ## Examples
 
