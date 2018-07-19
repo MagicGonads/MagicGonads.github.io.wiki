@@ -83,6 +83,7 @@ The image is coloured based on previous iterations to highlight the fractal elem
 ![43](https://raw.githubusercontent.com/MagicGonads/MagicGonads.github.io/master/CompiteratorImages/compiterator%20(43).png)
 ![44](https://raw.githubusercontent.com/MagicGonads/MagicGonads.github.io/master/CompiteratorImages/compiterator%20(44).png)
 ![45](https://raw.githubusercontent.com/MagicGonads/MagicGonads.github.io/master/CompiteratorImages/compiterator%20(45).png)
+![46](https://raw.githubusercontent.com/MagicGonads/MagicGonads.github.io/master/CompiteratorImages/compiterator%20(46).png)
 ![48](https://raw.githubusercontent.com/MagicGonads/MagicGonads.github.io/master/CompiteratorImages/compiterator%20(48).png)
 ![49](https://raw.githubusercontent.com/MagicGonads/MagicGonads.github.io/master/CompiteratorImages/compiterator%20(49).png)
 ![50](https://raw.githubusercontent.com/MagicGonads/MagicGonads.github.io/master/CompiteratorImages/compiterator%20(50).png)
