@@ -1,14 +1,14 @@
-`space`: Toggle RENDER/EDIT modes   
-`L alt` **HOLD** + LMB: Add node {EDIT}  
-`L mouse` **HOLD**: Delete node {EDIT}   
-`up arrow`: New layer {EDIT}
-`down arrow`: Delete top layer {EDIT}  
-`right arrow`: Next layer {EDIT}
-`left arrow`: Previous layer {EDIT}
-`E`: Cycle iteration mode and mouse input {RENDER}
-`B`: Cycle colour mode {RENDER}
-`N`: Toggle node reselection {RENDER}
-`M`: Toggle layer reselection {RENDER}
-`<`: Decrease colour cycle depth {RENDER}
-`>`: Increase colour cycle depth {RENDER}
-`enter`: Save Image {RENDER}
+* `space`: Toggle RENDER/EDIT modes   
+* `L alt` **HOLD** + LMB: Add node {EDIT}    
+* `L mouse` **HOLD**: Delete node {EDIT}     
+* `up arrow`: New layer {EDIT}   
+* `down arrow`: Delete top layer {EDIT}     
+* `right arrow`: Next layer {EDIT}    
+* `left arrow`: Previous layer {EDIT}    
+* `E`: Cycle iteration mode and mouse input {RENDER}    
+* `B`: Cycle colour mode {RENDER}   
+* `N`: Toggle node reselection {RENDER}    
+* `M`: Toggle layer reselection {RENDER}    
+* `<`: Decrease colour cycle depth {RENDER}    
+* `>`: Increase colour cycle depth {RENDER}    
+* `enter`: Save Image {RENDER}    
