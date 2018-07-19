@@ -5,8 +5,9 @@
 * `down arrow`: Delete top layer {EDIT}     
 * `right arrow`: Next layer {EDIT}    
 * `left arrow`: Previous layer {EDIT}    
+* 'R': Clear render {RENDER}
 * `E`: Cycle iteration mode and mouse input {RENDER}    
-* `B`: Cycle colour mode {RENDER}   
+* `B`: Cycle colour mode (clears window also) {RENDER}   
 * `N`: Cycle node exclusion {RENDER}    
 * `M`: Cycle layer exclusion {RENDER}    
 * `<`: Decrease colour cycle depth {RENDER}    
