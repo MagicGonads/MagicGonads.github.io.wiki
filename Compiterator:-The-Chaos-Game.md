@@ -3,14 +3,14 @@
 ## Controls
 
 * `space`: Toggle RENDER/EDIT modes     
-EDIT:   
+--EDIT--   
 * `L alt` **`HOLD`** + `L mouse`: Add node 
 * `L mouse` **`HOLD`**: Delete node  
 * `up arrow`: New layer
 * `down arrow`: Delete top layer   
 * `right arrow`: Next layer 
 * `left arrow`: Previous layer   
-RENDER:   
+--RENDER--   
 * `R`: Clear render
 * `E`: Cycle iteration mode and mouse input
 * `B`: Cycle colour mode (clears window also) 
