@@ -2,16 +2,16 @@
 
 ## Controls
 
-* `space`: Toggle RENDER/EDIT modes   
+* `space`: Toggle RENDER/EDIT modes     
 EDIT:   
 * `L alt` **`HOLD`** + `L mouse`: Add node 
 * `L mouse` **`HOLD`**: Delete node  
 * `up arrow`: New layer
 * `down arrow`: Delete top layer   
 * `right arrow`: Next layer 
-* `left arrow`: Previous layer
+* `left arrow`: Previous layer   
 RENDER:   
-* 'R': Clear render
+* `R`: Clear render
 * `E`: Cycle iteration mode and mouse input
 * `B`: Cycle colour mode (clears window also) 
 * `N`: Cycle node exclusion
