@@ -21,7 +21,7 @@
 * `M`: Cycle layer exclusion
 * `<`: Decrease colour cycle depth
 * `>`: Increase colour cycle depth
-* `enter`: Save Image
+* `enter`: Save Image (Right click the canvas and save manually if this doesn't work)
 
 ## Instructions
 In edit mode (default state):    
