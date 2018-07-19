@@ -58,6 +58,7 @@ There are three algorithms for the iteration:
 1. The iterated point moves to the midpoint of itself and the chosen node.
 1. The iterated point moves on a linear interpolation to the chosen node with a complex parameter.
 1. The iterated point moves by a rotation of a constant complex vector towards the chosen node.
+The image is coloured based on previous iterations to highlight the fractal elements of the image such as the self-similarities and symmetries.
 
 ## Examples
 
