@@ -1,5 +1,8 @@
 #### [Open the Compiterator](https://magicgonads.github.io/compiterator/index.html)
-
+* [Controls](https://github.com/MagicGonads/MagicGonads.github.io/wiki/Compiterator:-The-Chaos-Game#controls)
+* [Instructions](https://github.com/MagicGonads/MagicGonads.github.io/wiki/Compiterator:-The-Chaos-Game#instructions)
+* [Background Information](https://github.com/MagicGonads/MagicGonads.github.io/wiki/Compiterator:-The-Chaos-Game#background-information)
+* [Examples](https://github.com/MagicGonads/MagicGonads.github.io/wiki/Compiterator:-The-Chaos-Game#examples)
 ## Controls
 
 * `space`: Toggle RENDER/EDIT modes     
