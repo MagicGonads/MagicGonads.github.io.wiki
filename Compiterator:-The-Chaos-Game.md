@@ -3,8 +3,8 @@
 ## Controls
 
 * `space`: Toggle RENDER/EDIT modes   
-* `L alt` **HOLD** + LMB: Add node {EDIT}    
-* `L mouse` **HOLD**: Delete node {EDIT}     
+* `L alt` **`HOLD`** + `L mouse`: Add node {EDIT}    
+* `L mouse` **`HOLD`**: Delete node {EDIT}     
 * `up arrow`: New layer {EDIT}   
 * `down arrow`: Delete top layer {EDIT}     
 * `right arrow`: Next layer {EDIT}    
