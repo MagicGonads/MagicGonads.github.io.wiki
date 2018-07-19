@@ -1,6 +1,6 @@
 `space`: Toggle render/edit   
-`L alt` (Hold) + LMB: Add node   
-`L mouse` (Hold): Delete node   
+`L alt` **(Hold)** + LMB: Add node   
+`L mouse` **(Hold)**: Delete node   
 `up arrow`: New layer   
 `down arrow`: Delete top layer   
 `right arrow`: Next layer   
