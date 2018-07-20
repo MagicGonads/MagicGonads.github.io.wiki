@@ -29,7 +29,8 @@ In edit mode (default state):
    Use the up and down arrow keys to increase or decrease the total number of layers.   
    Use the right and left arrow keys to select the current layer that the new node will be part of.   
    Alt + Left Click to place a node at the cursor, an already existing node at the cursor will be overridden.   
-   Hold left click to remove any nodes at the cursor, it will not remove a node if it is the last of its layer.   
+   Hold left click to remove any nodes at the cursor, it will not remove a node if it is the last of its layer.
+   Layers that don't have any nodes are considered to have a node at the center of the screen.
 Press spacebar to move to render mode.   
 
 In render mode:   
