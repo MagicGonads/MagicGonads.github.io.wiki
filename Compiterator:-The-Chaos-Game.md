@@ -14,11 +14,15 @@
 * `right arrow`: Next layer 
 * `left arrow`: Previous layer   
 --RENDER--   
+* `Z`: Toggle render (freeze)
 * `R`: Clear render
-* `E`: Cycle iteration mode and mouse input
+* `W`: Cycle mouse input
+* `E`: Cycle iteration mode
 * `B`: Cycle colour mode (clears window also) 
 * `N`: Cycle node exclusion
 * `M`: Cycle layer exclusion
+* `H`: Jumble node order
+* `K`: Jumble layer order
 * `<`: Decrease colour cycle depth
 * `>`: Increase colour cycle depth
 * `enter`: Save Image (Right click the canvas and save manually if this doesn't work)
@@ -38,14 +42,19 @@ You can save the image in render mode using the enter key.
 _NOTE: If your window resizes due to the downloads bar popping up it will clear the render mode but the image can still be saved._   
 To clear the screen press R or go to edit mode and then back to render.   
 Pressing E will cycle the different algorithms for the chaos game, it will not clear the screen.   
-The mouse behaves differently in each algorithm:   
-* In the first mode clicking will draw the plot towards the cursor, this is not a useful feature.
-* In the second mode, clicking will set the complex parameter for the linear interpolation algorithm, drag the mouse around slowly to see accumulative effects.
-* In the third mode, clicking will set the complex parameter for the constant distance algorithm, drag the mouse around slowly to see accumulative effects.      
+* In the first mode, sets the complex parameter for the linear interpolation algorithm.
+* In the second mode, sets the complex parameter for the constant distance algorithm.     
+Pressing W will cycle the different mouse input settings.     
+The mouse behaves differently according to the mouse input setting:   
+* In the first mode clicking sets the complex parameter, drag the mouse around slowly to see accumulative effects.
+* In the second mode clicking sets the location of the origin for colouring, drag the mouse around slowly to see accumulative effects.
+* In the third mode clicking sets the location of the iterated point, can be used to see the attractor properties.
+* In the fourth mode clicking will draw the plot towards the cursor, this is not a useful feature.
                            
 Pressing N and M cycle the exclusion algorithm for the nodes and layers, this does not clear the screen. Both default to 0.   
 At the value of 1, no longer can the previously chosen item be chosen again.    
-Beyond 1 it excludes the "nth" next item from being chosen.
+Beyond 1 it excludes the "nth" next item from being chosen.     
+Use H and K to jumble the node and layer order to explore all the permutations of the exclusion effects.    
 
 You can cycle through different modes of the colours shown by pressing B. This will clear the screen.   
 The depth to which the colour algorithm refers to can be increased or decreased by using `>` and `<`.    
@@ -58,8 +67,7 @@ This program completes 500 iterations a frame.
    At 50% probability each iteration there is a chance that a new layer is chosen at random, this could include the layer previously selected.
    Each iteration in the chosen layer a single node is chosen at random, it also can include the node that was previously selected.  
 What layers and nodes can be selected in relevance to the previously selected layers and nodes can be changed.   
-There are three algorithms for the iteration:
-1. The iterated point moves to the midpoint of itself and the chosen node.
+There are two algorithms for the iteration:
 1. The iterated point moves on a linear interpolation to the chosen node with a complex parameter.
 1. The iterated point moves by a rotation of a constant complex vector towards the chosen node.
 The image is coloured based on previous iterations to highlight the fractal elements of the image such as the self-similarities and symmetries.
