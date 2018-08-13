@@ -43,7 +43,8 @@ _NOTE: If your window resizes due to the downloads bar popping up it will clear 
 To clear the screen press R or go to edit mode and then back to render.   
 Pressing E will cycle the different algorithms for the chaos game, it will not clear the screen.   
 * In the first mode, sets the complex parameter for the linear interpolation algorithm.
-* In the second mode, sets the complex parameter for the constant distance algorithm.     
+* In the second mode, sets the complex parameter for the constant distance algorithm.    
+ 
 Pressing W will cycle the different mouse input settings.     
 The mouse behaves differently according to the mouse input setting:   
 * In the first mode clicking sets the complex parameter, drag the mouse around slowly to see accumulative effects.
