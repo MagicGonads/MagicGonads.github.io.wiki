@@ -51,7 +51,7 @@ The mouse behaves differently according to the mouse input setting:
 * In the first mode clicking sets the complex parameter, drag the mouse around slowly to see accumulative effects.
 * In the second mode clicking sets the location of the origin for colouring, drag the mouse around slowly to see accumulative effects.
 * In the third mode clicking sets the location of the iterated point, can be used to see the attractor properties.
-* In the fourth mode clicking will draw the plot towards the cursor, this is not a useful feature.
+* In the fourth mode clicking will draw the plot towards the cursor, this is also useful to demonstrate the attractor.
                            
 Pressing N and M cycle the exclusion algorithm for the nodes and layers, this does not clear the screen. Both default to 0.   
 At the value of 1, no longer can the previously chosen item be chosen again.    
