@@ -41,6 +41,7 @@ In render mode:
 You can save the image in render mode using the enter key.   
 _NOTE: If your window resizes due to the downloads bar popping up it will clear the render mode but the image can still be saved._   
 To clear the screen press R or go to edit mode and then back to render.   
+Pressing Z toggles the rendering so that no changes occur, useful for pausing to inspect and for swapping modes for creative combinations.      
 Pressing E will cycle the different algorithms for the chaos game, it will not clear the screen.   
 * In the first mode, sets the complex parameter for the linear interpolation algorithm.
 * In the second mode, sets the complex parameter for the constant distance algorithm.    
