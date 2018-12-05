@@ -13,6 +13,8 @@ use the number keys to change the mouse modes
 
 1 -> parameter, 2 -> colour, 3 -> point iteration, 4-> cluster iteration, 5-> probability settings
 
+W is now unbound, it does not cycle mouse modes
+
 Don't mess with 5 very much or you might break the image fidelity and turn into a sad noise.
 
 E has a third mode, move points close to the origin/center to see any noticable shapes,
