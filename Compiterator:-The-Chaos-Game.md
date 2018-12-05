@@ -7,6 +7,8 @@
 
 ## BETA CONTROL CHANGES
 
+Documentation for the beta is not complete yet
+
 use the number keys to change the mouse modes
 
 1 -> parameter, 2 -> colour, 3 -> point iteration, 4-> cluster iteration, 5-> probability settings
