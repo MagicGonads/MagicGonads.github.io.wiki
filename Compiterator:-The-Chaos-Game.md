@@ -1,5 +1,5 @@
 #### [Open the Compiterator](https://magicgonads.github.io/compiterator/index.html)
-#### [Zip Release](https://github.com/MagicGonads/MagicGonads.github.io/releases/tag/1.6)
+#### [Zip Release](https://github.com/MagicGonads/MagicGonads.github.io/releases/tag/1.6.1)
 * [Controls](https://github.com/MagicGonads/MagicGonads.github.io/wiki/Compiterator:-The-Chaos-Game#controls)
 * [Instructions](https://github.com/MagicGonads/MagicGonads.github.io/wiki/Compiterator:-The-Chaos-Game#instructions)
 * [Background Information](https://github.com/MagicGonads/MagicGonads.github.io/wiki/Compiterator:-The-Chaos-Game#background-information)
