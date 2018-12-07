@@ -11,9 +11,10 @@ Documentation for the beta is not complete yet
 
 use the number keys to change the mouse modes
 
-1 -> parameter, 2 -> colour, 3 -> point iteration, 4-> cluster iteration, 5-> probability settings
+1 -> parameter, 2 -> colour, 3 -> point iteration, 4-> cluster iteration, 5-> probability settings, 6 -> Move latest point
 
-W is now unbound, it does not cycle mouse modes
+W now does not cycle mouse modes
+Q now toggles rendering rather than Z
 
 Don't mess with 5 very much or you might break the image fidelity and turn into a sad noise.
 
