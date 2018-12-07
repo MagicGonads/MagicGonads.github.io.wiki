@@ -91,12 +91,15 @@ This will increase the time it takes the render to fill but it can allow for a c
 
 ## Background Information
 The chaos game involves choosing points in a probabilistic algorithm and iterating the movement by some other algorithm to the chosen point of a tracked point.   
-This often produces mathematical attractors, shapes which are approached regardless of the starting value of the iteration given enough iterations.   
+This often produces mathematical attractors, shapes which are approached regardless of the starting value of the iteration given enough iterations.    
+
 This program completes 500 iterations a frame.   
    At 50% (variable) probability each iteration there is a chance that a new layer is chosen at random, this could include the layer previously selected.
-   Each iteration in the chosen layer a single node is chosen at random, it also can include the node that was previously selected.  
+   Each iteration in the chosen layer a single node is chosen at random, it also can include the node that was previously selected.    
+
 What layers and nodes can be selected in relevance to the previously selected layers and nodes can be changed.  
-The image is coloured based on previous iterations to highlight the fractal elements of the image such as the self-similarities and symmetries.      
+The image is coloured based on previous iterations to highlight the fractal elements of the image such as the self-similarities and symmetries.       
+
 There are three algorithms for the iteration:
 1. The iterated point moves on a linear interpolation to the chosen node with a complex parameter.     
 The parameter, based on the screen position, is mapped from the whole plane into the unit disk.
