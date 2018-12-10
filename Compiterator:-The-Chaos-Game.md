@@ -1,4 +1,4 @@
-#### [UPDATED!](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game)
+#### [UPDATED! New Location](https://github.com/AEFGP/AEFGP.github.io/wiki/Compiterator:-The-Chaos-Game)
 
 #### [Open the Compiterator](https://magicgonads.github.io/compiterator/index.html)
 #### [Zip Release](https://github.com/MagicGonads/MagicGonads.github.io/releases/tag/1.6.2)
